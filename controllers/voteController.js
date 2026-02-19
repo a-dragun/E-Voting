@@ -58,13 +58,13 @@ exports.castVote = async (req, res) => {
         res.json({
             success: true,
             txHash: receipt.transactionHash,
-            message: 'Hvala na glasanju! Vaš glas je anonimno zapisan.'
+            message: 'Hvala na glasovanju! Vaš glas je zapisan.'
         });
     } catch (err) {
         console.error(err);
         res.status(400).json({
             success: false,
-            message: 'Greška: Token je možda već iskorišten ili je nevažeći.'
+            message: 'Greška: Token je već iskorišten ili je nevažeći.'
         });
     }
 };
